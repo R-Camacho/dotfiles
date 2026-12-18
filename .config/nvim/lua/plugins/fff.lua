@@ -14,6 +14,9 @@ return {
           full_path = true, -- relative
         },
     },
+    select = {
+        select_window = function(_current_buf, _action) return nil end,
+    },
   },
   lazy = false, -- the plugin lazy-initialises itself
   keys = {
