@@ -130,7 +130,7 @@
     "custom/power": {
         "format" : "⏻ ",
 		"tooltip": false,
-        "on-click": "bash $HOME/.config/waybar/scripts/powermenu.sh"
+        "on-click": "bash $HOME/.config/Scripts/rofi_powermenu.sh"
 		// "menu": "on-click",
 		// "menu-file": "$HOME/.config/waybar/power_menu.xml", // Menu file in resources folder
 		// "menu-actions": {
